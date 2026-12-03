@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "description": "ST0525 DBS CA1 - Stainless Steel Bottle Shop",
   "main": "app.js",
-  "scripts": {
+
+"scripts": {
     "start": "node app.js",
-    "dev": "nodemon app.js"
-  },
+    "dev": "nodemon app.js",
+    "db:test": "node scripts/testDbConnection.js"
+},
   "dependencies": {
     "bcrypt": "^5.1.1",
     "dotenv": "^16.4.5",
