@@ -20,6 +20,8 @@ const toCamelCase = (str) =>
   str.replace(/_([a-z])/g, (_, letter) => letter.toUpperCase());
 
 const transformKeys = (obj) => {
+  // Dates are objects too; return them unchanged or they become {}
+  if (obj instanceof Date) return obj;
   if (Array.isArray(obj)) return obj.map(transformKeys);
   if (obj !== null && typeof obj === "object") {
     return Object.fromEntries(
