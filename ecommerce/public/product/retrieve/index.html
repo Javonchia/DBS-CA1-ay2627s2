@@ -22,64 +22,79 @@
     </div>
   </nav>
 
-  <!-- Page Header -->
-  <div class="page-header">
-    <div class="page-header-inner">
-      <h1>Our Products</h1>
-      <p>Discover our range of premium stainless steel bottles</p>
-    </div>
-  </div>
-
-  <!-- Main Content -->
-  <main class="main-content">
-
-    <!-- Search & Filter Bar -->
-    <div class="filter-bar">
-      <input type="text" id="searchInput" placeholder="🔍  Search products..." class="search-input" oninput="filterProducts()"/>
-      <select id="categoryFilter" class="filter-select" onchange="filterProducts()">
-        <option value="">All Categories</option>
-        <option value="Classic Bottle">Classic Bottle</option>
-        <option value="Insulated Bottle">Insulated Bottle</option>
-        <option value="Sports Bottle">Sports Bottle</option>
-        <option value="Tumbler">Tumbler</option>
-        <option value="Kids Bottle">Kids Bottle</option>
-        <option value="Infuser Bottle">Infuser Bottle</option>
-        <option value="Flask">Flask</option>
-        <option value="Travel Bottle">Travel Bottle</option>
-        <option value="Filtered Bottle">Filtered Bottle</option>
-        <option value="Corporate Gift">Corporate Gift</option>
-        <option value="Premium Bottle">Premium Bottle</option>
-        <option value="Tea Bottle">Tea Bottle</option>
-        <option value="Eco Bottle">Eco Bottle</option>
-      </select>
-      <select id="sortFilter" class="filter-select" onchange="filterProducts()">
-        <option value="default">Sort By: Default</option>
-        <option value="price-asc">Price: Low to High</option>
-        <option value="price-desc">Price: High to Low</option>
-        <option value="name-asc">Name: A–Z</option>
-      </select>
-    </div>
-
-    <!-- Stats Bar -->
-    <div class="stats-bar">
-      <span id="productCount">Loading products...</span>
-    </div>
-
-    <!-- Message -->
-    <div id="message" class="message hidden"></div>
-
-    <!-- Product Grid -->
-    <div class="product-grid" id="productGrid">
-      <!-- Skeleton loaders -->
-      <div class="product-card skeleton"></div>
-      <div class="product-card skeleton"></div>
-      <div class="product-card skeleton"></div>
-      <div class="product-card skeleton"></div>
-      <div class="product-card skeleton"></div>
-      <div class="product-card skeleton"></div>
-    </div>
-
+  <!-- Single product view, shown for /product/retrieve?id=... -->
+  <main class="main-content hidden" id="singleView">
+    <a href="/product/retrieve">&larr; Back to all products</a>
+    <h2>Retrieve Single Product</h2>
+    <div id="singleMessage" class="message hidden"></div>
+    <div class="table-scroll" id="productDetail"></div>
+    <h3>Reviews For This Product</h3>
+    <div id="reviewList"></div>
   </main>
+
+  <!-- All products view -->
+  <div id="listView">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="page-header-inner">
+        <h1>Our Products</h1>
+        <p>Discover our range of premium stainless steel bottles</p>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Search & Filter Bar -->
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="🔍  Search products..." class="search-input" oninput="filterProducts()"/>
+        <select id="categoryFilter" class="filter-select" onchange="filterProducts()">
+          <option value="">All Categories</option>
+          <option value="Classic Bottle">Classic Bottle</option>
+          <option value="Insulated Bottle">Insulated Bottle</option>
+          <option value="Sports Bottle">Sports Bottle</option>
+          <option value="Tumbler">Tumbler</option>
+          <option value="Kids Bottle">Kids Bottle</option>
+          <option value="Infuser Bottle">Infuser Bottle</option>
+          <option value="Flask">Flask</option>
+          <option value="Travel Bottle">Travel Bottle</option>
+          <option value="Filtered Bottle">Filtered Bottle</option>
+          <option value="Corporate Gift">Corporate Gift</option>
+          <option value="Premium Bottle">Premium Bottle</option>
+          <option value="Tea Bottle">Tea Bottle</option>
+          <option value="Eco Bottle">Eco Bottle</option>
+        </select>
+        <select id="sortFilter" class="filter-select" onchange="filterProducts()">
+          <option value="default">Sort By: Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name-asc">Name: A–Z</option>
+        </select>
+      </div>
+
+      <!-- Stats Bar -->
+      <div class="stats-bar">
+        <span id="productCount">Loading products...</span>
+      </div>
+
+      <!-- Message -->
+      <div id="message" class="message hidden"></div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid">
+        <!-- Skeleton loaders -->
+        <div class="product-card skeleton"></div>
+        <div class="product-card skeleton"></div>
+        <div class="product-card skeleton"></div>
+        <div class="product-card skeleton"></div>
+        <div class="product-card skeleton"></div>
+        <div class="product-card skeleton"></div>
+      </div>
+
+    </main>
+
+  </div>
 
   <footer class="footer">
     <p>© 2025 HydroMax Shop · ST0525 Database Systems CA1</p>
